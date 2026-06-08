@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Friendship Day Kriti ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff6b9d,#ffc3d6);
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:90%;
+    max-width:700px;
+    background:rgba(255,255,255,.95);
+    padding:35px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+    position:relative;
+    z-index:10;
+}
+
+.page{
+    display:none;
+    animation:fade .8s ease;
+}
+
+.page.active{
+    display:block;
+}
+
+h1{
+    color:#ff4081;
+    margin-bottom:15px;
+}
+
+p{
+    font-size:18px;
+    line-height:1.8;
+    color:#444;
+    margin:15px 0;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#ff4081;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    margin-top:15px;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+table{
+    width:100%;
+    margin-top:15px;
+    border-collapse:collapse;
+}
+
+td{
+    padding:10px;
+    border:1px solid #ddd;
+}
+
+.final{
+    color:#ff4081;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.heart{
+    position:absolute;
+    font-size:20px;
+    animation:float 6s linear infinite;
+    opacity:.8;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    100%{
+        transform:translateY(-120px);
+        opacity:1;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="page active">
+    <h1>💖 Happy Friendship Day Kriti 💖</h1>
+    <p>
+        Loading World's Best Friend...
+        <br><br>
+        Please Wait ⏳❤️
+    </p>
+    <button onclick="nextPage()">Start ➜</button>
+</div>
+
+<div class="page">
+    <h1>😂 Kriti Ki Pehchan</h1>
+    <p>
+        👧 Naam : Kriti <br>
+        📚 Profession : Gyaan Distributor <br>
+        😌 Hobby : Bina maange advice dena <br>
+        🤭 Talent : Kisi bhi topic ko lecture me badal dena
+    </p>
+    <button onclick="nextPage()">Next ➜</button>
+</div>
+
+<div class="page">
+    <h1>📢 Complaint Box</h1>
+    <p>
+        Complaint No.1 : Bahut gyaan deti ho 😭<br>
+        Complaint No.2 : Bahut zyada gyaan deti ho 😭<br>
+        Complaint No.3 : Itna gyaan deti ho ki pehle dono points dobara likhne pade 😭😂
+    </p>
+    <button onclick="nextPage()">Next ➜</button>
+</div>
+
+<div class="page">
+    <h1>🤔 Sach Bataun?</h1>
+    <p>
+        Haan thoda irritate hota hu jab lecture start ho jata hai 😭
+        <br><br>
+        Lekin sach ye bhi hai ki tumhari aadhi baatein baad me sahi hi nikalti hain. 😌❤️
+    </p>
+    <button onclick="nextPage()">Next ➜</button>
+</div>
+
+<div class="page">
+    <h1>📋 Friendship Report Card</h1>
+
+    <table>
+        <tr>
+            <td>❤️ Caring</td>
+            <td>100/10</td>
+        </tr>
+        <tr>
+            <td>😂 Funny</td>
+            <td>100/10</td>
+        </tr>
+        <tr>
+            <td>🤗 Supportive</td>
+            <td>100/10</td>
+        </tr>
+        <tr>
+            <td>📚 Gyaan Dena</td>
+            <td>∞/10</td>
+        </tr>
+    </table>
+
+    <button onclick="nextPage()">Next ➜</button>
+</div>
+
+<div class="page">
+    <h1>🌸 Thank You</h1>
+
+    <p>
+        Thank you meri bakwaas sunne ke liye,
+        mujhe tolerate karne ke liye,
+        aur har situation me saath dene ke liye.
+    </p>
+
+    <p>
+        Har kisi ko tum jaisi dost nahi milti. ❤️
+    </p>
+
+    <button onclick="nextPage()">Next ➜</button>
+</div>
+
+<div class="page">
+    <h1>💌 Dear Kriti</h1>
+
+    <p>
+        Kabhi mazaak, kabhi ladai,
+        kabhi random baatein,
+        kabhi tumhara gyaan...
+        😭😂
+    </p>
+
+    <p>
+        Lekin in sab ke beech ek baat kabhi nahi badli —
+        tum meri favourite logon me se ek ho. ❤️
+    </p>
+
+    <p>
+        Aur haan...
+        <br><br>
+        Tum jitna bhi gyaan do,
+        dosti cancel nahi hogi. 😌🌷
+    </p>
+
+    <p class="final">
+        Happy Friendship Day Kriti ❤️<br>
+        Best Friend Forever ♾️
+    </p>
+
+    <button onclick="secret()">
+        Secret Message 🤫
+    </button>
+</div>
+
+</div>
+
+<script>
+let current=0;
+const pages=document.querySelectorAll(".page");
+
+function nextPage(){
+    pages[current].classList.remove("active");
+    current++;
+    pages[current].classList.add("active");
+}
+
+function secret(){
+    alert("⚠️ Warning: Agar Kriti kisi topic pe 'Sun meri baat...' bol de, to samajh jao 30 minute ka lecture start hone wala hai 😭😂❤️");
+}
+
+function createHeart(){
+    let heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤️";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(Math.random()*3+3)+"s";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },6000);
+}
+
+setInterval(createHeart,400);
+</script>
+
+</body>
+</html>
